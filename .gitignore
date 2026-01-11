@@ -1,0 +1,40 @@
+# =====================
+# OS / Editor
+# =====================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =====================
+# Python
+# =====================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.env.local
+
+# =====================
+# Node / React
+# =====================
+node_modules/
+build/
+dist/
+.cache/
+.yarn/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =====================
+# Mongo / Logs
+# =====================
+*.log
+
+# =====================
+# Misc
+# =====================
+coverage/
